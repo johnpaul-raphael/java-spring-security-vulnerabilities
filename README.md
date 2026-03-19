@@ -2,7 +2,7 @@
 
 > **100 real-world security vulnerabilities** every Java developer should know — with vulnerable code examples and secure fixes, side by side.
 
-🔗 **Live site:** [View on GitHub Pages](https://YOUR_USERNAME.github.io/java-spring-security-vulnerabilities)
+🔗 **Live site:** [View on GitHub Pages](https://johnpaul-raphael.github.io/java-spring-security-vulnerabilities)
 
 ---
 
@@ -38,11 +38,11 @@ A fully interactive, single-file reference covering **100 critical Java and Spri
 ## Usage
 
 ### Option 1 — View online
-Visit the [GitHub Pages site](https://YOUR_USERNAME.github.io/java-spring-security-vulnerabilities).
+Visit the [GitHub Pages site](https://johnpaul-raphael.github.io/java-spring-security-vulnerabilities).
 
 ### Option 2 — Run locally
 ```bash
-git clone https://github.com/YOUR_USERNAME/java-spring-security-vulnerabilities.git
+git clone https://github.com/johnpaul-raphael/java-spring-security-vulnerabilities.git
 cd java-spring-security-vulnerabilities
 open index.html   # macOS
 # or: xdg-open index.html  (Linux)
