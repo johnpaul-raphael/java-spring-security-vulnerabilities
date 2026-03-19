@@ -101,15 +101,8 @@ Severity: `Critical` · `High` · `Medium` · `Low`
 ## References
 
 - [OWASP Top 10](https://owasp.org/www-project-top-ten/)
-- [CWE/MITRE](https://cwe.mitre.org/)
 - [Spring Security Reference](https://docs.spring.io/spring-security/reference/)
 - [NIST Guidelines](https://www.nist.gov/cyberframework)
-
----
-
-## License
-
-MIT License — free to use, share, and build upon.
 
 ---
 
